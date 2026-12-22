@@ -1,0 +1,41 @@
+{
+    "name": "stijnhau/avatar-bundle",
+    "description": "Profile pictures for Symfony apps: checked and stored uploads, replaced and removed cleanly, with the player's initial as the stand-in.",
+    "keywords": ["symfony", "bundle", "avatar", "profile-picture", "upload", "image"],
+    "homepage": "https://github.com/stijnhau/avatar-bundle",
+    "type": "symfony-bundle",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.4",
+        "ext-mbstring": "*",
+        "doctrine/orm": "^3.0",
+        "symfony/asset": "^8.1",
+        "symfony/config": "^8.1",
+        "symfony/dependency-injection": "^8.1",
+        "symfony/framework-bundle": "^8.1",
+        "symfony/http-foundation": "^8.1",
+        "symfony/http-kernel": "^8.1",
+        "symfony/mime": "^8.1",
+        "symfony/translation": "^8.1",
+        "symfony/twig-bundle": "^8.1"
+    },
+    "require-dev": {
+        "doctrine/doctrine-bundle": "^3.0",
+        "phpunit/phpunit": "^13.4",
+        "symfony/yaml": "^8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "Stijnhau\\AvatarBundle\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Stijnhau\\AvatarBundle\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}

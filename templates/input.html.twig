@@ -1,0 +1,2 @@
+<input type="file" name="avatar" accept="{{ accept }}" required data-max-size="{{ max_size }}" data-too-large="{{ 'That image is too large: it can be up to %limit% MB.'|trans({'%limit%': limit}, 'StijnhauAvatarBundle') }}" onchange="this.setCustomValidity(this.files[0]?.size > this.dataset.maxSize ? this.dataset.tooLarge : ''); this.reportValidity()"
+    {%- for name, value in attributes %}{% if value is not same as(false) %} {{ name }}{% if value is not same as(true) %}="{{ value }}"{% endif %}{% endif %}{% endfor %}>
